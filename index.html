@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f8f7" />
+    <meta name="description" content="Wongai Rankin — AI engineer building practical machine learning, computer vision and agentic software." />
+    <meta property="og:title" content="Wongai Rankin — AI Engineer" />
+    <meta property="og:description" content="I make complex technology feel simple. Explore selected AI and software engineering projects." />
+    <meta property="og:type" content="website" />
+    <title>Wongai Rankin — AI Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='%2319181c' stroke='%237850d8' stroke-width='2'/%3E%3Cpath d='M14 18h7l6 20 5-16h4l5 16 6-20h7L46 46h-6l-6-18-6 18h-6z' fill='%23ffffff'/%3E%3Ccircle cx='51' cy='46' r='3.5' fill='%237850d8'/%3E%3C/svg%3E" />
+    <link rel="alternate icon" type="image/svg+xml" href="./favicon.svg?v=w5" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="wordmark" href="#top" aria-label="Wongai Rankin, home">
+          <span class="wordmark-mark">W<span>.</span></span>
+          <span class="wordmark-name">WONGAI RANKIN</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a href="#work" data-switch-tab="work">Selected work</a>
+          <a href="#experience" data-switch-tab="experience">Experience</a>
+          <a href="#education" data-switch-tab="education">Education</a>
+          <a href="#about">About</a>
+          <a href="#connect">Connect</a>
+          <a href="#contact" class="nav-contact">Let's talk <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> JOHANNESBURG, SOUTH AFRICA <span class="eyebrow-separator">/</span> REMOTE-READY</p>
+          <h1 id="hero-title" class="hero-title">Wongai <span class="hero-highlight">Rankin<span class="highlight-period">.</span></span></h1>
+          <p class="hero-intro">I'm Wongai — an AI engineer who turns ideas into useful software. I build intelligent tools that solve real problems, from spotting defects on a production line to making everyday workflows easier.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span class="button-arrow" aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="mailto:Wongairank@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-footnote"><span class="footnote-line"></span><span>AI ENGINEERING · MACHINE LEARNING · SOFTWARE</span></div>
+        </div>
+
+        <div class="hero-art" aria-label="Portrait and manga-inspired illustration rotating every couple seconds" role="img">
+          <div class="art-topline"><span id="art-mode-label">FIG. 01 // ART</span><span id="art-sub-label">IDEA → IMPACT</span></div>
+          <div class="manga-frame" id="hero-art-frame" title="Click to rotate between illustration and portrait">
+            <!-- Mode A: Abstract Manga Illustration -->
+            <div class="manga-illustration-layer" id="manga-layer-art">
+              <div class="manga-speed speed-one"></div>
+              <div class="manga-speed speed-two"></div>
+              <div class="manga-speed speed-three"></div>
+              <div class="art-orbit orbit-one"></div>
+              <div class="art-orbit orbit-two"></div>
+              <div class="art-core"><span>W</span></div>
+              <div class="art-spark spark-one">✳</div>
+              <div class="art-spark spark-two">✦</div>
+              <div class="speech-bubble bubble-idea">BIG IDEA<span>?</span></div>
+              <div class="speech-bubble bubble-built">MADE<br />USEFUL<span>!</span></div>
+              <div class="art-caption">THOUGHT<br />INTO<br /><b>REALITY</b></div>
+              <div class="panel-number">01</div>
+            </div>
+
+            <!-- Mode B: Real Portrait Image -->
+            <div class="manga-photo-layer" id="manga-layer-photo" aria-hidden="true">
+              <img src="./assets/images/Classic-Portfolio_Image.jpeg" alt="Wongai Rankin portrait" class="manga-photo-img" />
+              <div class="photo-halftone-overlay"></div>
+              <div class="speech-bubble bubble-photo">WONGAI<span>.AI</span></div>
+              <div class="art-caption photo-caption">HUMAN<br />IN THE<br /><b>LOOP</b></div>
+              <div class="panel-number">02</div>
+            </div>
+
+            <!-- Halftone Dot Transition Curtain -->
+            <div class="halftone-curtain" id="halftone-curtain" aria-hidden="true"></div>
+
+            <button type="button" class="art-flip-indicator" id="art-flip-btn" aria-label="Rotate between illustration and portrait">
+              <span class="flip-dot"></span><span id="flip-label">FLIP</span>
+            </button>
+          </div>
+          <div class="art-bottomline"><span id="art-bottom-left">CURIOUS BY NATURE.</span><span id="art-bottom-right">BUILT WITH PURPOSE.</span></div>
+        </div>
+      </section>
+
+      <section class="quick-facts section-wrap" aria-label="At a glance">
+        <div class="fact"><strong>7</strong><span>years coding</span></div>
+        <div class="fact"><strong>AI<span>/</span>ML</strong><span>specialisation</span></div>
+        <div class="fact"><strong>2</strong><span>professional roles</span></div>
+        <div class="fact fact-note"><span>My focus</span><strong>Useful technology.<br />Thoughtful engineering.</strong></div>
+      </section>
+
+      <section class="work-section section-wrap section-space" id="work" aria-label="Portfolio showcase">
+        <span id="experience" class="tab-anchor" aria-hidden="true"></span>
+        <span id="education" class="tab-anchor" aria-hidden="true"></span>
+
+        <div class="showcase-tabs-header" data-reveal>
+          <div class="showcase-tabs-nav" role="tablist" aria-label="Portfolio showcase sections">
+            <button type="button" class="section-tab-btn is-active" data-tab="work" id="tab-btn-work" role="tab" aria-selected="true" aria-controls="panel-work">
+              <span class="tab-kicker">01 / FEATURED WORK</span>
+              <h2 class="tab-heading">Selected <span>work.</span></h2>
+            </button>
+            <button type="button" class="section-tab-btn" data-tab="experience" id="tab-btn-experience" role="tab" aria-selected="false" aria-controls="panel-experience" tabindex="-1">
+              <span class="tab-kicker">02 / BACKGROUND</span>
+              <h2 class="tab-heading">Experience<span>.</span></h2>
+            </button>
+            <button type="button" class="section-tab-btn" data-tab="education" id="tab-btn-education" role="tab" aria-selected="false" aria-controls="panel-education" tabindex="-1">
+              <span class="tab-kicker">03 / QUALIFICATIONS</span>
+              <h2 class="tab-heading">Education<span>.</span></h2>
+            </button>
+          </div>
+
+          <div class="tabs-aside-area">
+            <div class="tab-aside-content is-active" data-tab-aside="work">
+              <p class="section-aside">Real problems, practical applications.<br />A little of what I've been working on.</p>
+            </div>
+            <div class="tab-aside-content" data-tab-aside="experience">
+              <p class="section-aside">A mix of industry engineering<br />and helping others learn to code.</p>
+            </div>
+            <div class="tab-aside-content" data-tab-aside="education">
+              <p class="section-aside">Dual-award degree with AI specialisation.<br /><a class="text-link" href="./wongai-rankin-cv.pdf" target="_blank" rel="noreferrer">View full CV <span aria-hidden="true">↗</span></a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 1: Selected Work -->
+        <div class="tab-panel is-active" id="panel-work" data-tab-panel="work" role="tabpanel" aria-labelledby="tab-btn-work">
+          <div class="project-list">
+            <article class="project-card project-volt" data-reveal>
+              <div class="project-visual" aria-label="VoltStock Inventory Telemetry & AI Co-pilot Dashboard" data-open-project="voltstock" role="button" tabindex="0" title="Click to view deep-dive case study">
+                <div class="project-window">
+                  <div class="project-window-bar">
+                    <span class="mini-dots"><i></i><i></i><i></i></span>
+                    <span class="project-window-title">VOLTSTOCK // TELEMETRY & CO-PILOT</span>
+                    <span class="project-window-badge">LIVE SYSTEM</span>
+                  </div>
+                  <div class="project-image-wrap">
+                    <img src="./assets/projects/voltstock-1.jpg" alt="VoltStock Executive Telemetry & Inventory KPI Dashboard" class="project-image" loading="lazy" />
+                  </div>
+                </div>
+                <span class="visual-stamp">01 / AGENTIC COMMERCE</span>
+              </div>
+              <div class="project-info">
+                <div class="project-index">01 <span>—</span> AGENTIC AI & SOFTWARE</div>
+                <h3 data-open-project="voltstock" class="project-title-clickable" role="button" tabindex="0">VoltStock</h3>
+                <p class="project-lead">A smarter way to manage stock.</p>
+                <p class="project-description">An inventory platform with an AI co-pilot. Warehouse teams can ask questions, update stock and manage reorders through a simple conversation — instead of digging through spreadsheets.</p>
+                <div class="project-tags"><span>AI co-pilot</span><span>Inventory</span><span>Automated procurement</span><span>Google AP2</span><span>MCP Server</span></div>
+                
+                <div class="project-actions">
+                  <button type="button" class="button button-primary button-deepdive" data-open-project="voltstock">
+                    Deep Dive &amp; Architecture <span class="button-arrow" aria-hidden="true">↗</span>
+                  </button>
+                  <a class="button button-quiet button-repo" href="https://github.com/AkaZinhle/VoltStock" target="_blank" rel="noreferrer">
+                    GitHub Repo <span>↗</span>
+                  </a>
+                </div>
+
+                <details class="project-details">
+                  <summary>Quick Technical Summary <span class="details-plus" aria-hidden="true">+</span></summary>
+                  <div class="details-content"><p>Built with React and TypeScript, FastAPI and MongoDB Atlas. A schema-aware Model Context Protocol (MCP) server exposes structured database tools to a Dify ReAct agent. Google’s Agent Payments Protocol (AP2) supports autonomous procurement using signed mandates. The platform also tracks turnover, shipped value, safety stock and reorder points with an audit trail.</p></div>
+                </details>
+              </div>
+              <button type="button" class="project-corner-link" data-open-project="voltstock" aria-label="Open VoltStock Case Study">↗</button>
+            </article>
+
+            <article class="project-card project-pcb" data-reveal>
+              <div class="project-visual" aria-label="PCB Defect Detector Live AOI Camera Feed & Multimodal Reasoning" data-open-project="pcb-detector" role="button" tabindex="0" title="Click to view deep-dive case study">
+                <div class="project-window">
+                  <div class="project-window-bar">
+                    <span class="mini-dots"><i></i><i></i><i></i></span>
+                    <span class="project-window-title">PCB DEFECT DETECTOR // AOI INFERENCE</span>
+                    <span class="project-window-badge">YOLOV8 + OLLAMA</span>
+                  </div>
+                  <div class="project-image-wrap">
+                    <img src="./assets/projects/pcb-detection-1.jpg" alt="PCB Defect Detector Live AOI Camera Feed & Sub-Millimeter Bounding Boxes" class="project-image" loading="lazy" />
+                  </div>
+                </div>
+                <span class="visual-stamp">02 / COMPUTER VISION</span>
+              </div>
+              <div class="project-info">
+                <div class="project-index">02 <span>—</span> COMPUTER VISION</div>
+                <h3 data-open-project="pcb-detector" class="project-title-clickable" role="button" tabindex="0">PCB Defect Detector</h3>
+                <p class="project-lead">Find the fault. Explain the fix.</p>
+                <p class="project-description">A visual inspection tool that spots manufacturing defects on circuit boards, explains what went wrong and suggests how to fix it — helping people understand issues faster.</p>
+                <div class="project-tags"><span>Live detection</span><span>AI explanations</span><span>Reporting</span><span>YOLOv8</span><span>Ollama</span></div>
+
+                <div class="project-actions">
+                  <button type="button" class="button button-primary button-deepdive" data-open-project="pcb-detector">
+                    Deep Dive &amp; Architecture <span class="button-arrow" aria-hidden="true">↗</span>
+                  </button>
+                  <a class="button button-quiet button-repo" href="https://github.com/AkaZinhle/PCB-Defect-Detector" target="_blank" rel="noreferrer">
+                    GitHub Repo <span>↗</span>
+                  </a>
+                </div>
+
+                <details class="project-details">
+                  <summary>Quick Technical Summary <span class="details-plus" aria-hidden="true">+</span></summary>
+                  <div class="details-content"><p>Combined a custom YOLOv8 model with local Ollama vision models (Llava/Moondream). The system detects and categorises six defect classes, then uses an asynchronous reasoning worker to produce descriptions, severity ratings and remediation guidance. A Next.js dashboard provides camera streaming, scan history and Excel/PDF analytics reports.</p></div>
+                </details>
+              </div>
+              <button type="button" class="project-corner-link" data-open-project="pcb-detector" aria-label="Open PCB Defect Detector Case Study">↗</button>
+            </article>
+
+            <article class="project-card project-underwrite" data-reveal>
+              <div class="project-visual" aria-label="UnderWrite.AI Commercial Loan Risk Dashboard & Document Intelligence" data-open-project="underwrite-ai" role="button" tabindex="0" title="Click to view deep-dive case study">
+                <div class="project-window">
+                  <div class="project-window-bar">
+                    <span class="mini-dots"><i></i><i></i><i></i></span>
+                    <span class="project-window-title">UNDERWRITE.AI // RISK ASSESSMENT</span>
+                    <span class="project-window-badge">FINTECH RAG</span>
+                  </div>
+                  <div class="project-image-wrap">
+                    <img src="./assets/projects/risses-ai-1.jpg" alt="UnderWrite.AI Risk Review Dashboard and Document Ingestion" class="project-image" loading="lazy" />
+                  </div>
+                </div>
+                <span class="visual-stamp">03 / DOCUMENT INTELLIGENCE</span>
+              </div>
+              <div class="project-info">
+                <div class="project-index">03 <span>—</span> AI & DOCUMENT ANALYSIS</div>
+                <h3 data-open-project="underwrite-ai" class="project-title-clickable" role="button" tabindex="0">UnderWrite.AI</h3>
+                <p class="project-lead">Less time reviewing. Clearer decisions.</p>
+                <p class="project-description">An AI assistant that reviews business loan and insurance documents, checks relevant information and produces a clear risk summary to support human decision-making.</p>
+                <div class="project-tags"><span>Document analysis</span><span>Research assistant</span><span>Risk summaries</span><span>Dify ReAct</span><span>SSE Client</span></div>
+
+                <div class="project-actions">
+                  <button type="button" class="button button-primary button-deepdive" data-open-project="underwrite-ai">
+                    Deep Dive &amp; Architecture <span class="button-arrow" aria-hidden="true">↗</span>
+                  </button>
+                  <a class="button button-quiet button-repo" href="https://github.com/AkaZinhle/Rissess.ai" target="_blank" rel="noreferrer">
+                    GitHub Repo <span>↗</span>
+                  </a>
+                </div>
+
+                <details class="project-details">
+                  <summary>Quick Technical Summary <span class="details-plus" aria-hidden="true">+</span></summary>
+                  <div class="details-content"><p>Developed a ReAct agent in Dify with retrieval-augmented generation, a policy knowledge base, web-reputation search and GPT-4o synthesis. The agent can make up to five tool-use iterations. Results stream to the frontend through a typed Server-Sent Events client with retry and exception handling.</p></div>
+                </details>
+              </div>
+              <button type="button" class="project-corner-link" data-open-project="underwrite-ai" aria-label="Open UnderWrite.AI Case Study">↗</button>
+            </article>
+          </div>
+
+          <div class="more-work" data-reveal>
+            <div><p class="eyebrow">ALSO IN THE WORKS <span class="eyebrow-purple">/ 04</span></p><h3>More experiments.<br /><span>More things learned.</span></h3></div>
+            <div class="more-work-list">
+              <div><span>Computer vision</span><p>Traffic Sign Identifier <small>— Classifying 43 German traffic sign types.</small> <a class="more-work-link" href="https://github.com/AkaZinhle/CV-Traffic-Sign-Identifier" target="_blank" rel="noreferrer">Repo ↗</a></p></div>
+              <div><span>Computer vision</span><p>Pedestrian & Vehicle Detection <small>— Real-time detection from webcam video.</small> <a class="more-work-link" href="https://github.com/AkaZinhle" target="_blank" rel="noreferrer">GitHub ↗</a></p></div>
+              <div><span>Local language models</span><p>Mistral-7B News Extractor <small>— Fine-tuned to turn text into concise structured summaries.</small> <a class="more-work-link" href="https://github.com/AkaZinhle" target="_blank" rel="noreferrer">GitHub ↗</a></p></div>
+              <div><span>Machine learning</span><p>Salary Prediction <small>— A regression project comparing OLS, Ridge and Lasso.</small> <a class="more-work-link" href="https://github.com/AkaZinhle" target="_blank" rel="noreferrer">GitHub ↗</a></p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Experience -->
+        <div class="tab-panel" id="panel-experience" data-tab-panel="experience" role="tabpanel" aria-labelledby="tab-btn-experience" hidden>
+          <div class="experience-list">
+            <article class="experience-item" data-reveal>
+              <div class="experience-date">SEPT 2025 — JUN 2026</div>
+              <div class="experience-main">
+                <h3>AI Engineering Work-Based Learning</h3>
+                <p class="experience-company">Asrix BHD</p>
+                <p>Worked with engineering teams to build real-time computer vision systems, fine-tune a local language model and connect model workflows to production APIs.</p>
+                <div class="experience-tags"><span>Computer vision</span><span>LLM fine-tuning</span><span>Production APIs</span></div>
+              </div>
+              <div class="experience-mark" aria-hidden="true">01</div>
+            </article>
+            <article class="experience-item" data-reveal>
+              <div class="experience-date">2019</div>
+              <div class="experience-main">
+                <h3>Assistant Coding Teacher</h3>
+                <p class="experience-company">GotGame — WeCode Academy, client: Nokia</p>
+                <p>Helped make programming easier to understand by teaching software concepts, guiding workshop attendees and debugging Java and Python projects with students.</p>
+                <div class="experience-tags"><span>Teaching</span><span>Java</span><span>Python</span></div>
+              </div>
+              <div class="experience-mark" aria-hidden="true">02</div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: Education -->
+        <div class="tab-panel" id="panel-education" data-tab-panel="education" role="tabpanel" aria-labelledby="tab-btn-education" hidden>
+          <div class="education-grid" data-reveal>
+            <article class="education-card">
+              <span class="education-year">2023 — 2026</span>
+              <h3>BSc Computer Science (Hons)</h3>
+              <p>Taylor's University & University of the West of England</p>
+              <div class="education-meta"><span>AI specialisation</span><span>Dual award</span><span>CGPA 3.49</span></div>
+              <p class="education-note">Dean's List · August 2025</p>
+            </article>
+            <article class="education-card education-secondary">
+              <span class="education-year">ADDITIONAL QUALIFICATIONS</span>
+              <h3>Certifications</h3>
+              <ul class="cert-list">
+                <li>CS50's Introduction to AI with Python</li>
+                <li>AWS Certified Cloud Practitioner</li>
+                <li>Oracle Java Foundations</li>
+                <li>Salesforce Trailblazer</li>
+                <li>International Computer Driving Licence</li>
+                <li>Leadership Development Course</li>
+                <li>First Aid Level 2</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section-space" id="about" aria-labelledby="about-title">
+        <div class="section-wrap about-grid">
+          <div class="about-title-block" data-reveal>
+            <p class="eyebrow">A LITTLE ABOUT ME <span class="eyebrow-purple">/ 02</span></p>
+            <h2 id="about-title">Curious mind.<br /><span>Practical mindset.</span></h2>
+            <div class="about-doodle" aria-hidden="true"><span>✳</span><i></i><b>KEEP<br />MAKING</b></div>
+          </div>
+          <div class="about-copy" data-reveal>
+            <p class="about-lead">I enjoy taking something complicated and making it genuinely useful.</p>
+            <p>My work sits where AI meets everyday problems. I’m interested in how machine learning, computer vision and intelligent agents can help people make better decisions, save time and do their work with more confidence.</p>
+            <p>I've spent seven years building with code, learning across the stack and turning ideas into working prototypes. I care about the engineering behind a product — but also about whether the person using it can understand it.</p>
+            <div class="about-signoff"><span class="signoff-line"></span><span>WONGAI RANKIN</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="toolkit-section section-space" aria-labelledby="toolkit-title">
+        <div class="section-wrap toolkit-grid">
+          <div data-reveal><p class="eyebrow">THE TOOLS I WORK WITH <span class="eyebrow-purple">/ 04</span></p><h2 id="toolkit-title">My toolkit<span>.</span></h2><p class="toolkit-intro">A practical mix of programming, AI and the software needed to bring an idea to life.</p></div>
+          <div class="toolkit-groups" data-reveal>
+            <div class="toolkit-row"><h3>Programming</h3><p>Python · C++ · Java · C# · SQL · TypeScript · HTML/CSS</p></div>
+            <div class="toolkit-row"><h3>AI & machine learning</h3><p>PyTorch · TensorFlow · Keras · YOLO · OpenCV · Ollama · Hugging Face · Unsloth</p></div>
+            <div class="toolkit-row"><h3>Intelligent applications</h3><p>LLM fine-tuning · RAG · MCP · AP2 · Dify · ReAct agents</p></div>
+            <div class="toolkit-row"><h3>Building products</h3><p>React · Next.js · FastAPI · Flask · Streamlit · MongoDB · SQLite · AWS</p></div>
+            <div class="toolkit-row"><h3>Data & analysis</h3><p>Pandas · NumPy · Scikit-learn · Matplotlib · Data visualisation</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Connect & Links Section -->
+      <section class="connect-hub-section section-space" id="connect" aria-labelledby="connect-title">
+        <div class="section-wrap">
+          <div class="section-heading" data-reveal>
+            <div>
+              <p class="eyebrow">DIRECT PROFILES &amp; CREDENTIALS <span class="eyebrow-purple">/ 05</span></p>
+              <h2 id="connect-title">Connect <span>&amp; Links.</span></h2>
+            </div>
+            <p class="section-aside">Direct channels to view code repositories, connect professionally,<br />or download my comprehensive curriculum vitae.</p>
+          </div>
+
+          <div class="connect-grid" data-reveal>
+            <!-- LinkedIn Card -->
+            <a class="connect-card card-linkedin" href="https://www.linkedin.com/in/wongai-rankin" target="_blank" rel="noreferrer">
+              <div class="connect-card-top">
+                <span class="connect-badge">PROFESSIONAL PROFILE</span>
+                <span class="connect-corner-icon" aria-hidden="true">↗</span>
+              </div>
+              <div class="connect-card-body">
+                <h3>LinkedIn</h3>
+                <p>Industry engineering network, work-based learning endorsements, and career timeline.</p>
+              </div>
+              <div class="connect-card-footer">
+                <span class="connect-handle">linkedin.com/in/wongai-rankin</span>
+                <span class="connect-cta">Open Profile ↗</span>
+              </div>
+            </a>
+
+            <!-- GitHub Card -->
+            <a class="connect-card card-github" href="https://github.com/AkaZinhle" target="_blank" rel="noreferrer">
+              <div class="connect-card-top">
+                <span class="connect-badge">CODE REPOSITORIES</span>
+                <span class="connect-corner-icon" aria-hidden="true">↗</span>
+              </div>
+              <div class="connect-card-body">
+                <h3>GitHub</h3>
+                <p>Public repositories, autonomous ReAct agent pipelines, computer vision models, and full-stack source code.</p>
+              </div>
+              <div class="connect-card-footer">
+                <span class="connect-handle">github.com/AkaZinhle</span>
+                <span class="connect-cta">Explore Repos ↗</span>
+              </div>
+            </a>
+
+            <!-- CV Download Card -->
+            <a class="connect-card card-cv" href="./wongai-rankin-cv.pdf" target="_blank" download="Wongai_Rankin_CV.pdf" rel="noreferrer">
+              <div class="connect-card-top">
+                <span class="connect-badge">OFFICIAL RESUME</span>
+                <span class="connect-corner-icon" aria-hidden="true">↓</span>
+              </div>
+              <div class="connect-card-body">
+                <h3>Download CV</h3>
+                <p>Full curriculum vitae detailing academic achievements, Dean's List honours, technical skills, and certifications.</p>
+              </div>
+              <div class="connect-card-footer">
+                <span class="connect-handle">W.Rankin_CV.pdf · Verified</span>
+                <span class="connect-cta">Download PDF ↓</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-wrap contact-inner">
+          <div class="contact-topline"><span>HAVE A GOOD ONE IN MIND?</span><span>LET'S MAKE IT HAPPEN ↘</span></div>
+          <p class="eyebrow">THE NEXT CHAPTER <span class="contact-purple">/ 06</span></p>
+          <h2 id="contact-title">Let's build<br />something <span>useful.</span></h2>
+          <p class="contact-copy">Have a project, an opportunity or just want to talk about what’s possible with AI? I'd be glad to hear from you.</p>
+          <a class="contact-email" href="mailto:Wongairank@gmail.com">Wongairank@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="contact-links"><a href="https://www.linkedin.com/in/wongai-rankin" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/AkaZinhle" target="_blank" rel="noreferrer">GitHub ↗</a><a href="./wongai-rankin-cv.pdf" target="_blank" rel="noreferrer">Download CV ↗</a></div>
+          <div class="contact-spark" aria-hidden="true">✳</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="footer-mark" href="#top">W<span>.</span></a>
+      <p>Designed with intent. Built with curiosity.</p>
+      <a class="back-to-top" href="#top">BACK TO TOP ↑</a>
+      <span class="footer-year">© <span id="year">2026</span> WONGAI RANKIN</span>
+    </footer>
+
+    <!-- Flagship Project Deep-Dive Modal -->
+    <div class="case-study-backdrop" id="case-study-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-case-title">
+      <div class="case-study-dialog">
+        <!-- Sticky Header Bar -->
+        <div class="modal-header">
+          <div class="modal-header-meta">
+            <span class="modal-badge" id="modal-project-badge">CASE STUDY 01</span>
+            <span class="modal-meta-sep">/</span>
+            <span class="modal-category" id="modal-project-category">AGENTIC AI</span>
+            <span class="modal-meta-sep">·</span>
+            <span class="modal-timeline" id="modal-project-timeline">2026</span>
+          </div>
+          <div class="modal-header-actions">
+            <a href="#" target="_blank" rel="noreferrer" class="modal-github-btn" id="modal-github-link" title="Open Source Repository">
+              GitHub Repo ↗
+            </a>
+            <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close Case Study">✕</button>
+          </div>
+        </div>
+
+        <!-- Scrollable Modal Content -->
+        <div class="modal-scroll-area">
+          <div class="modal-hero">
+            <div class="modal-title-row">
+              <h2 id="modal-case-title" class="modal-title">VoltStock</h2>
+              <p class="modal-subtitle" id="modal-case-subtitle">AI-Powered Autonomous Inventory &amp; Agentic Commerce</p>
+            </div>
+            <p class="modal-tagline" id="modal-case-tagline"></p>
+            <div class="modal-tags" id="modal-case-tags"></div>
+          </div>
+
+          <!-- Modal Internal Navigation Tabs -->
+          <div class="modal-tabs-nav" role="tablist" aria-label="Case study sections">
+            <button type="button" class="modal-tab-btn is-active" data-modal-tab="architecture" role="tab" aria-selected="true" aria-controls="modal-panel-architecture">Architecture &amp; Flow</button>
+            <button type="button" class="modal-tab-btn" data-modal-tab="challenges" role="tab" aria-selected="false" aria-controls="modal-panel-challenges">Challenges &amp; Results</button>
+            <button type="button" class="modal-tab-btn" data-modal-tab="agent" role="tab" aria-selected="false" aria-controls="modal-panel-agent">Agent Reasoning</button>
+            <button type="button" class="modal-tab-btn" data-modal-tab="gallery" role="tab" aria-selected="false" aria-controls="modal-panel-gallery">Screenshots Gallery</button>
+          </div>
+
+          <!-- Tab Panel 1: Architecture & Flow -->
+          <div class="modal-panel is-active" id="modal-panel-architecture" role="tabpanel">
+            <div class="modal-problem-box">
+              <div class="modal-section-label">INDUSTRIAL PROBLEM STATEMENT</div>
+              <p id="modal-problem-text"></p>
+            </div>
+
+            <div class="modal-section-block">
+              <div class="modal-section-label">SYSTEM ARCHITECTURE SUMMARY</div>
+              <p id="modal-architecture-summary" class="modal-lead-text"></p>
+
+              <div class="modal-section-label" style="margin-top: 24px;">PIPELINE EXECUTION STAGES</div>
+              <div class="modal-flow-grid" id="modal-flow-stages"></div>
+
+              <div class="modal-section-label" style="margin-top: 28px;">DECOUPLED COMPONENT NODES</div>
+              <div class="modal-nodes-grid" id="modal-component-nodes"></div>
+            </div>
+          </div>
+
+          <!-- Tab Panel 2: Challenges & Results -->
+          <div class="modal-panel" id="modal-panel-challenges" role="tabpanel" hidden>
+            <div class="modal-section-block">
+              <div class="modal-section-label">ENGINEERING CHALLENGES &amp; ARCHITECTURAL SOLUTIONS</div>
+              <div class="modal-challenges-list" id="modal-challenges-list"></div>
+
+              <div class="modal-section-label" style="margin-top: 32px;">MEASURED BENCHMARKS &amp; RESULTS</div>
+              <div class="modal-results-grid" id="modal-results-grid"></div>
+
+              <div class="modal-section-label" style="margin-top: 32px;">IMPLEMENTATION HIGHLIGHTS</div>
+              <ul class="modal-highlights-list" id="modal-highlights-list"></ul>
+            </div>
+          </div>
+
+          <!-- Tab Panel 3: Agent Reasoning -->
+          <div class="modal-panel" id="modal-panel-agent" role="tabpanel" hidden>
+            <div class="modal-section-block">
+              <div class="modal-section-label">AUTONOMOUS MULTI-STEP REASONING LIFECYCLE</div>
+              <p class="modal-lead-text">Step-by-step Think-Act-Observe loop orchestrating specialized tools, schema inspection, and verification gates.</p>
+              <div class="modal-agent-steps" id="modal-agent-steps"></div>
+            </div>
+          </div>
+
+          <!-- Tab Panel 4: Screenshots Gallery -->
+          <div class="modal-panel" id="modal-panel-gallery" role="tabpanel" hidden>
+            <div class="modal-section-block">
+              <div class="modal-section-label">HIGH-RESOLUTION SYSTEM TELEMETRY &amp; INTERFACES</div>
+              <div class="modal-gallery-grid" id="modal-gallery-grid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
