@@ -1,4 +1,4 @@
-# Zee Rankin — Minimal Portfolio
+# Wongai Rankin — Minimal Portfolio
 
 A responsive, single-page portfolio built with Vite and Anime.js 4.5. The visual direction is minimal black-and-white with a restrained purple accent and manga-inspired panel details.
 
@@ -22,17 +22,22 @@ The production site is generated in `dist/`.
 
 ## Deploy to GitHub Pages
 
-1. Push this project to a GitHub repository on the `main` branch.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, select **GitHub Actions** as the source.
-4. Push to `main` (or run the workflow manually from **Actions**). The included workflow installs dependencies, builds the site and deploys `dist/`.
+1. Initialize Git in the project directory (`zee-minimal-portfolio/`):
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git branch -M main
+   ```
+2. Create a new repository on GitHub (e.g. `portfolio` or `<username>.github.io`).
+3. Connect and push your repository:
+   ```bash
+   git remote add origin https://github.com/<username>/<repo-name>.git
+   git push -u origin main
+   ```
+4. In your GitHub repository:
+   - Go to **Settings → Pages**.
+   - Under **Build and deployment → Source**, select **GitHub Actions**.
+5. The included workflow (`.github/workflows/deploy.yml`) will automatically trigger on push, build the site with Vite, and deploy it to your GitHub Pages URL!
 
-Vite is configured with a relative base path, so assets and the CV work from a GitHub Pages project URL as well as a custom domain.
-
-## Animation and accessibility
-
-Anime.js handles the hero entrance timeline, staggered CTA reveals, viewport reveals, subtle hover/press motion and ambient illustration movement. Interactions are restrained, use transform/opacity where practical, and pause ambient movement when the tab is hidden. The site includes keyboard-accessible navigation, visible focus styles, semantic sections, native disclosure controls and a `prefers-reduced-motion` path.
-
-## Content
-
-Project descriptions and career details are based on the supplied CV. The PDF is available at `public/zee-rankin-cv.pdf` and is linked from the site.
+Vite is configured with `base: './'` so assets, images, and the CV work seamlessly on custom domains as well as project subpaths (e.g. `https://<username>.github.io/<repo-name>/`).
