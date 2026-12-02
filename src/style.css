@@ -106,7 +106,8 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .bubble-built { right: 9%; bottom: 18%; transform: rotate(6deg); }
 .art-caption { position: absolute; top: 40%; left: 8%; font: 9px/1.5 var(--mono); letter-spacing: .12em; color: #6e6974; transform: rotate(-90deg) translateX(-50%); transform-origin: left top; }
 .art-caption b { color: var(--purple); }
-.art-spark { position: absolute; color: var(--purple); font-size: 29px; }
+.art-spark { position: absolute; width: 29px; height: 29px; color: var(--purple); }
+.art-spark svg { display: block; width: 100%; height: 100%; }
 .spark-one { top: 19%; right: 17%; }
 .spark-two { bottom: 23%; left: 20%; font-size: 19px; color: var(--ink); }
 .panel-number { position: absolute; right: 25px; top: 26px; font: 10px var(--mono); color: #89848e; }
@@ -261,7 +262,8 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .about-title-block h2 { margin-top: 21px; color: #ffffff; }
 .about-doodle { position: relative; width: 210px; height: 125px; margin-top: 60px; border: 1px solid #3c3844; background: #232128; transform: rotate(-5deg); }
 .about-doodle::before { content: ''; position: absolute; width: 70px; height: 70px; left: 22px; top: 25px; border: 1px solid #a27ef8; border-radius: 50%; box-shadow: 7px 7px 0 -2px #232128, 7px 7px 0 -1px #a27ef8; }
-.about-doodle span { position: absolute; left: 43px; top: 39px; color: #bda8ee; font-size: 31px; }
+.about-doodle span { position: absolute; left: 43px; top: 39px; color: #bda8ee; }
+.about-doodle svg { display: block; width: 31px; height: 31px; }
 .about-doodle i { position: absolute; height: 1px; width: 64px; right: 22px; top: 45px; background: #888291; transform: rotate(-15deg); }
 .about-doodle b { position: absolute; right: 23px; top: 56px; font: 9px/1.4 var(--mono); letter-spacing: .11em; color: #eae7ef; }
 .about-copy { max-width: 500px; padding-top: 40px; }
@@ -399,7 +401,7 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
 .contact-email:hover { color: #c7b5f1; }.contact-email:hover span { transform: translate(4px, -4px); }
 .contact-links { display: flex; gap: 23px; margin-top: 54px; color: #b4afba; font: 10px var(--mono); }
 .contact-links a { transition: color .2s; }.contact-links a:hover { color: #c7b5f1; }
-.contact-spark { position: absolute; right: 4%; top: 27%; color: #8f72cf; font-size: clamp(110px, 19vw, 230px); opacity: .5; }
+.contact-spark { position: absolute; right: 4%; top: 27%; width: clamp(110px, 19vw, 230px); height: clamp(110px, 19vw, 230px); color: #8f72cf; opacity: .5; }
 
 .site-footer { min-height: 94px; display: flex; align-items: center; gap: 20px; }
 .footer-mark { width: 31px; height: 31px; font-size: 18px; }
@@ -506,7 +508,7 @@ button, a, summary { -webkit-tap-highlight-color: transparent; }
   .contact-section h2 { font-size: clamp(54px, 14vw, 78px); }
   .contact-copy { max-width: 340px; font-size: 12px; }
   .contact-links { flex-wrap: wrap; gap: 17px; margin-top: 44px; }
-  .contact-spark { top: 36%; right: -12%; font-size: 145px; opacity: .25; }
+  .contact-spark { top: 36%; right: -12%; width: 145px; height: 145px; opacity: .25; }
   .site-footer { min-height: 100px; display: grid; grid-template-columns: 36px 1fr; gap: 6px 12px; padding-block: 22px; }
   .footer-mark { grid-column: 1; grid-row: 1 / 3; }
   .site-footer p { grid-column: 2; grid-row: 1; align-self: center; }
