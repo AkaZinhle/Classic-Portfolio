@@ -52,10 +52,10 @@
         </div>
 
         <div class="hero-art" aria-label="Portrait and manga-inspired illustration rotating every couple seconds" role="img">
-          <div class="art-topline"><span id="art-mode-label">FIG. 01 // ART</span><span id="art-sub-label">IDEA → IMPACT</span></div>
+          <div class="art-topline"><span id="art-mode-label">FIG. 01 // PORTRAIT</span><span id="art-sub-label">ENGINEER → CODE</span></div>
           <div class="manga-frame" id="hero-art-frame" title="Click to rotate between illustration and portrait">
             <!-- Mode A: Abstract Manga Illustration -->
-            <div class="manga-illustration-layer" id="manga-layer-art">
+            <div class="manga-illustration-layer is-hidden" id="manga-layer-art" aria-hidden="true">
               <div class="manga-speed speed-one"></div>
               <div class="manga-speed speed-two"></div>
               <div class="manga-speed speed-three"></div>
@@ -71,7 +71,7 @@
             </div>
 
             <!-- Mode B: Real Portrait Image -->
-            <div class="manga-photo-layer" id="manga-layer-photo" aria-hidden="true">
+            <div class="manga-photo-layer is-active" id="manga-layer-photo" aria-hidden="false">
               <img src="./assets/images/Classic-Portfolio_Image.jpeg" alt="Wongai Rankin portrait" class="manga-photo-img" />
               <div class="photo-halftone-overlay"></div>
               <div class="speech-bubble bubble-photo">WONGAI<span>.AI</span></div>
@@ -83,7 +83,7 @@
             <div class="halftone-curtain" id="halftone-curtain" aria-hidden="true"></div>
 
             <button type="button" class="art-flip-indicator" id="art-flip-btn" aria-label="Rotate between illustration and portrait">
-              <span class="flip-dot"></span><span id="flip-label">FLIP</span>
+              <span class="flip-dot"></span><span id="flip-label">ART</span>
             </button>
           </div>
           <div class="art-bottomline"><span id="art-bottom-left">CURIOUS BY NATURE.</span><span id="art-bottom-right">BUILT WITH PURPOSE.</span></div>

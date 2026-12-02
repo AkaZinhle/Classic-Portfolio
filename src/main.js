@@ -225,7 +225,7 @@ const artSubLabel = document.getElementById('art-sub-label');
 const flipLabel = document.getElementById('flip-label');
 const artFlipBtn = document.getElementById('art-flip-btn');
 
-let showingPhoto = false;
+let showingPhoto = true;
 let isFlipping = false;
 
 function rotateFigureArt() {
